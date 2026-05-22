@@ -1,0 +1,8 @@
+BEGIN;
+DROP TABLE IF EXISTS audit_log;
+DROP TABLE IF EXISTS certificates;
+DROP TABLE IF EXISTS routes;
+DROP TABLE IF EXISTS provisioning_tasks;
+DROP TABLE IF EXISTS services;
+DROP TABLE IF EXISTS tenants;
+COMMIT;

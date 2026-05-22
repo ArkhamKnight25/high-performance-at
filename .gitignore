@@ -1,0 +1,32 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go
+vendor/
+
+# Rust
+sidecars/**/target/
+sidecars/**/Cargo.lock
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.idea/
+.vscode/
+
+# Local data
+data/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
